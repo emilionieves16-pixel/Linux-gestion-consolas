@@ -1,0 +1,29 @@
+=== EVIDENCIA R2 Tue Dec  1 09:51:45 PM -04 2026 ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:5e00:eab:41bd:69be/64 fd17:625c:f037:2:a00:27ff:fe6a:b2f6/64 fe80::a00:27ff:fe6a:b2f6/64 
+lxcbr0           DOWN           10.0.3.1/24 fc42:5009:ba4b:5ab0::1/64 
+waydroid0        UP             192.168.240.1/24 fe80::216:3eff:fe00:1/64 
+vethvyPB5P@if2   UP             
+--- Waydroid ---
+Session:	RUNNING
+Container:	RUNNING
+Vendor type:	MAINLINE
+IP address:	192.168.240.112
+Session user:	vboxuser(1000)
+Wayland display:	wayland-0
+--- Audio ---
+**** List of PLAYBACK Hardware Devices ****
+card 0: I82801AAICH [Intel 82801AA-ICH], device 0: Intel ICH [Intel 82801AA-ICH]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+--- Resolucion / DRM ---
+1280x800
+1920x1440
+1856x1392
+1792x1344
+2048x1152
+1920x1200
+1920x1200
+1920x1080
+1600x1200
+1680x1050
