@@ -1,0 +1,13 @@
+=== ESQUEMA DE PARTICIONES (SEMANA 4) ===
+NAME   FSTYPE FSVER LABEL  UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+loop0  ext4   1.0   /      a3153466-002a-481f-8143-b4849fd03dd7    5.7G    54% /var/lib/waydroid/rootfs
+loop1  ext4   1.0   vendor b589897e-f14f-4f14-84a2-e0d58e126b44    5.7G    54% /var/lib/waydroid/rootfs/vendor
+sda                                                                            
+├─sda1 ext4   1.0          0de92094-f56a-4b16-8771-db68155b977a    5.7G    54% /var/lib/waydroid/rootfs/vendor/waydroid.prop
+│                                                                              /
+├─sda2                                                                         
+└─sda5 swap   1            09522ce9-8384-49f3-afa1-39dd64071639                [SWAP]
+sr0                                                                            
+zram0  swap   1            63314e1a-8515-496d-9f41-712af2e40c24                [SWAP]
+=== MODO FIRMWARE ===
+BIOS / Legacy
