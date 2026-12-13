@@ -1,0 +1,27 @@
+=== PESO WAYDROID ===
+4.0K	/var/lib/waydroid/cache_http
+4.0K	/var/lib/waydroid/host-permissions
+2.3G	/var/lib/waydroid/images
+24K	/var/lib/waydroid/lxc
+8.0K	/var/lib/waydroid/overlay
+12K	/var/lib/waydroid/overlay_rw
+20K	/var/lib/waydroid/overlay_work
+2.2G	/var/lib/waydroid/rootfs
+4.0K	/var/lib/waydroid/waydroid_base.prop
+4.0K	/var/lib/waydroid/waydroid.cfg
+36K	/var/lib/waydroid/waydroid.log
+total 2.3G
+-rw-r--r-- 1 root root 1.8G Dec  1 00:20 system.img
+-rw-r--r-- 1 root root 537M Dec  1 00:21 vendor.img
+=== ESTADO Y MONTAJES ===
+Session:	RUNNING
+Container:	RUNNING
+Vendor type:	MAINLINE
+IP address:	192.168.240.112
+Session user:	vboxuser(1000)
+Wayland display:	wayland-0
+/var/lib/waydroid/images/system.img on /var/lib/waydroid/rootfs type ext4 (ro,relatime)
+overlay on /var/lib/waydroid/rootfs type overlay (ro,relatime,lowerdir=/var/lib/waydroid/overlay:/var/lib/waydroid/rootfs,upperdir=/var/lib/waydroid/overlay_rw/system,workdir=/var/lib/waydroid/overlay_work/system)
+/var/lib/waydroid/images/vendor.img on /var/lib/waydroid/rootfs/vendor type ext4 (ro,relatime)
+overlay on /var/lib/waydroid/rootfs/vendor type overlay (ro,relatime,lowerdir=/var/lib/waydroid/overlay/vendor:/var/lib/waydroid/rootfs/vendor,upperdir=/var/lib/waydroid/overlay_rw/vendor,workdir=/var/lib/waydroid/overlay_work/vendor)
+/dev/sda1 on /var/lib/waydroid/rootfs/vendor/waydroid.prop type ext4 (rw,relatime,errors=remount-ro)
